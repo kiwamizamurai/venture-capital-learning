@@ -1,0 +1,59 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "スタートアップファイナンス完全ガイド"
+  subtitle: "Cap Table Management と企業価値評価の実践ガイド"
+  date: today
+  chapters:
+    - index.qmd
+    - chapter01.qmd
+    - chapter02.qmd
+    - chapter03.qmd
+    - chapter04.qmd
+    - chapter05.qmd
+    - chapter06.qmd
+    - chapter07.qmd
+  
+  sidebar:
+    style: docked
+    background: light
+    
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    code-fold: true
+    code-tools: true
+    highlight-style: github
+    mermaid:
+      theme: default
+    
+  pdf:
+    documentclass: book
+    geometry: 
+      - top=30mm
+      - bottom=30mm
+      - left=25mm
+      - right=25mm
+    papersize: a4
+    lang: ja
+    pdf-engine: xelatex
+    mainfont: "Noto Serif CJK JP"
+    sansfont: "Noto Sans CJK JP"
+    monofont: "Source Code Pro"
+    fontsize: 11pt
+    linestretch: 1.5
+
+execute:
+  echo: true
+  warning: false
+  message: false
+  cache: true
+
+lang: ja
